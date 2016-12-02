@@ -16,3 +16,7 @@ Review missing features and enhancements than can be implemented to help rsyslog
 
 * rsyslog documentation is worse than logstash's. Less user-friendly, spread among multiple files and requires much more trial-and-error.
 * elastic beats seem to be a lightweight logstash in order to improve efficiency, and tests should be driven in order to guess if it will worth the effort.
+
+
+# Trackers
+* REK project tracker: https://github.com/rsyslog/rsyslog/projects/1
