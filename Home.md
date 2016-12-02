@@ -1,4 +1,4 @@
-# eRk draft
+# REK draft
 
 After a few messages being sent on the mail list, and having http://lists.adiscon.net/pipermail/rsyslog/2016-November/043555.html as the _Grand Finale_ we have created this page to discuss, in a more resilient way, what it should be part of this.
 
